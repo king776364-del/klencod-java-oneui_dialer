@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OneUI Dialer</string>
+
+    <string name="title_contacts">جهات الاتصال</string>
+    <string name="title_keypad">لوحة المفاتيح</string>
+    <string name="title_settings">الإعدادات</string>
+
+    <string name="nav_contacts">👤\nجهات الاتصال</string>
+    <string name="nav_keypad">⌨\nالمفاتيح</string>
+    <string name="nav_settings">⚙\nالإعدادات</string>
+
+    <string name="search_hint">ابحث بالاسم أو الرقم</string>
+    <string name="tab_all">الكل</string>
+    <string name="tab_favorites">المفضلة</string>
+    <string name="empty_contacts">لا توجد جهات اتصال لعرضها</string>
+    <string name="empty_no_permission">اسمح بالوصول إلى جهات الاتصال لعرضها</string>
+
+    <string name="drawer_title">OneUI Dialer</string>
+    <string name="drawer_contacts">👤  جهات الاتصال</string>
+    <string name="drawer_keypad">⌨  لوحة المفاتيح</string>
+    <string name="drawer_settings">⚙  الإعدادات</string>
+
+    <string name="settings_default_title">تطبيق الاتصال الافتراضي</string>
+    <string name="settings_default_desc">اجعل هذا التطبيق هو المسؤول عن الاتصال</string>
+    <string name="settings_default_btn">تعيين كتطبيق اتصال افتراضي</string>
+    <string name="default_already">التطبيق هو الاتصال الافتراضي بالفعل</string>
+    <string name="default_failed">تعذر فتح إعدادات التطبيق الافتراضي على هذا الجهاز</string>
+
+    <string name="settings_video_title">فيديو خلفية بطاقة الاتصال</string>
+    <string name="settings_video_btn">اختيار فيديو</string>
+    <string name="video_none">لم يتم اختيار فيديو</string>
+    <string name="video_selected">تم اختيار الفيديو</string>
+    <string name="video_pick_failed">تعذر فتح منتقي الفيديو</string>
+
+    <string name="settings_tts_title">قراءة اسم المتصل صوتياً</string>
+    <string name="settings_tts_switch">تفعيل القراءة الصوتية</string>
+    <string name="settings_tts_test">تجربة الصوت</string>
+    <string name="tts_unavailable">الصوت العربي غير متوفر على هذا الجهاز</string>
+    <string name="tts_test_text">اتصال من أحمد</string>
+    <string name="tts_calling">جارٍ الاتصال بـ %1$s</string>
+
+    <string name="enter_number">أدخل رقماً أولاً</string>
+    <string name="call_failed">تعذر إجراء المكالمة</string>
+    <string name="call_permission_needed">يلزم السماح بصلاحية الاتصال</string>
+</resources>
